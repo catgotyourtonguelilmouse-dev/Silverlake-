@@ -1,0 +1,23 @@
+SILVERLAKE 2027 — CHANGE QA
+============================
+
+Changes in this update:
+[PASS] Removed the technical 189/44 profile-coverage paragraph from the tree section.
+[PASS] Removed the "Chapter six" kicker above the tree title.
+[PASS] Kept the tree title, tree illustration, fullscreen and zoom controls.
+[PASS] Replaced the two separate group/personal forms with one wish form.
+[PASS] Wish form contains exactly two inputs: Name and Message.
+[PASS] Message maxlength is 3,000 characters.
+[PASS] Removed recipient, personal-note and local export controls.
+[PASS] Wish wall cards display only the name and message.
+[PASS] Added Supabase REST read/write integration.
+[PASS] Added SQL schema and RLS policies for public read/insert.
+[PASS] Added configuration file and setup instructions.
+[PASS] All 189 referenced profile image assets exist.
+[PASS] Main JavaScript passes Node syntax validation.
+[PASS] ZIP archive integrity verified.
+
+Important deployment requirement:
+The shared database is not live until a Supabase project URL and anon/public
+key are entered in supabase-config.js. Never put a service_role key in the
+website. Browser visual testing was not available in this environment.

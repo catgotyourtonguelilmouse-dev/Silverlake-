@@ -1,0 +1,45 @@
+SILVERLAKE 2027 — SHARED WISH WALL SETUP
+==========================================
+
+The wish form intentionally has only TWO fields:
+1. Name (maximum 60 characters)
+2. Message (maximum 3,000 characters)
+
+The database stores those two user-entered values. `id` and `created_at`
+are database metadata used to identify and order entries.
+
+CONNECT THE SHARED DATABASE
+---------------------------
+1. Create a free project at https://supabase.com/
+2. Open the project's SQL Editor.
+3. Paste the contents of `supabase_setup.sql` and run it.
+4. Open Project Settings -> API (or API Keys).
+5. Copy the Project URL and the anon/public key.
+6. Open `supabase-config.js` and replace:
+     https://YOUR_PROJECT_REF.supabase.co
+     YOUR_SUPABASE_ANON_KEY
+   with the real Project URL and anon/public key.
+7. Save the file and upload the whole Silverlake_2027 folder to a static
+   HTTPS host. Keep `index.html`, `supabase-config.js`, and the assets folder
+   together.
+
+IMPORTANT
+---------
+- Never paste a Supabase `service_role` or secret key into this website.
+- The anon/public key is designed for browser use; Row Level Security in the
+  included SQL controls access.
+- Anyone with the website link can read and submit wishes. This is required
+  for a shared wall. Public anonymous forms can attract spam; for a large
+  public launch, add a CAPTCHA/edge-function rate limit before sharing widely.
+- Wishes are not stored in localStorage. They are read from and written to
+  the shared Supabase table, so visitors see the same wall.
+- The site cannot connect to a real shared database until the project URL
+  and anon/public key are entered in `supabase-config.js`.
+
+TEST
+----
+After configuration and deployment:
+1. Submit a test wish from one device.
+2. Open the website on another device/browser.
+3. Confirm the same name and message appear.
+4. Try a message over 3,000 characters; the form should prevent it.
