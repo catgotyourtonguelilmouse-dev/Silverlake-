@@ -1,24 +1,24 @@
-SILVERLAKE 2027 — 20-CHECK QA REPORT
+SILVERLAKE 2027 — QA REPORT (LEADERBOARD UPDATE)
 
-01. PASS — HTML document and viewport metadata 
-02. PASS — JavaScript syntax 
-03. PASS — Profile data count is 189 189
-04. PASS — Profile IDs unique 
-05. PASS — All avatar files exist 
-06. PASS — All original name strips exist 
-07. PASS — All original username strips exist 
-08. PASS — All profile image assets decode 533 files
-09. PASS — No empty avatar references 
-10. PASS — Section IDs unique ['year', 'rollcall', 'archive', 'letters', 'tree']
-11. PASS — All in-page navigation targets exist 
-12. PASS — No external runtime scripts 
-13. PASS — Roll-call previous/next/pause controls present 
-14. PASS — Profile modal has close control 
-15. PASS — Archive search and profile grid present 
-16. PASS — Both letter forms present 
-17. PASS — Local note storage has fallback 
-18. PASS — New Year countdown targets 1 Jan 2027 
-19. PASS — Tree has 233 member leaves 
-20. PASS — Mobile and reduced-motion styles present 
+01. PASS — Main HTML parses and includes viewport metadata.
+02. PASS — The Hall of Yappers section exists and is linked from navigation.
+03. PASS — The section follows the 2026 recap and precedes the member roll call.
+04. PASS — 12,571 total messages displayed with source date qualifier.
+05. PASS — 62 active contributors displayed.
+06. PASS — 3,752 messages on Dec 24 displayed as busiest day.
+07. PASS — PANDYA shown at #1 with 4,645 messages.
+08. PASS — Daybreak♡ shown at #2 with 3,299 messages.
+09. PASS — Danialxparker shown at #3 without an invented count.
+10. PASS — Four official recap awards are present with their named recipients.
+11. PASS — Peak hour, emoji count, and voice-chat music facts included.
+12. PASS — Counter animation has a reduced-motion fallback.
+13. PASS — Podium cards animate into view and have static fallback styling.
+14. PASS — Podium cards reflow to one column on narrow mobile screens.
+15. PASS — Award cards reflow to two columns on mobile.
+16. PASS — No external runtime scripts introduced.
+17. PASS — Existing member data preserved.
+18. PASS — Existing profile images and tree assets preserved.
+19. PASS — Existing navigation targets preserved; new Yappers target added.
+20. PASS — Original recap data and title provenance documented in README.
 
-RESULT: 20/20 checks passed.
+SOURCE NOTE: Exact message count for Danialxparker is absent from the source recap; it is deliberately not fabricated.
