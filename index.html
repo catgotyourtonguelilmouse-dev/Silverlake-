@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#06110d"><meta name="description" content="Silverlake 2027 — a New Year time capsule for the people who made the year."/><title>Silverlake 2027 — One group. A thousand memories.</title>
 <style>
-:root{--bg:#030907;--panel:#071a13;--panel2:#0b241a;--ink:#f3f8f3;--muted:#a6b8ad;--mint:#9cebd0;--gold:#e4d7b6;--line:#c8f5de25;--white:#f5fff8;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}body{margin:0;background:radial-gradient(ellipse at 50% 12%,#123b2b 0,#071a12 38%,#030907 82%);color:var(--ink);font-family:var(--sans);overflow-x:hidden}body.lock{overflow:hidden}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}.grain{position:fixed;inset:0;pointer-events:none;z-index:8;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}.stars{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background-image:radial-gradient(#e9fff4 1px,transparent 1px),radial-gradient(#a6e8c9 1px,transparent 1px);background-size:83px 83px,131px 131px;background-position:0 0,38px 55px;animation:starDrift 70s linear infinite}@keyframes starDrift{to{background-position:500px 700px,-350px 450px}}#fireworks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:.58}.shell{position:relative;z-index:3;max-width:1180px;margin:auto;padding:0 24px}.topbar{height:70px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:#04100ce8;backdrop-filter:blur(16px);padding:0 max(24px,calc((100vw - 1180px)/2));}.brand{font-size:11px;letter-spacing:.3em;color:var(--mint);font-weight:750}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{font-size:10px;letter-spacing:.15em;color:#d0dfd5;text-transform:uppercase}.navlinks a:hover{color:var(--mint)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:50%;width:40px;height:40px}.hero{min-height:calc(100svh - 70px);display:grid;place-items:center;text-align:center;padding:80px 0 95px;position:relative}.hero:before{content:'';position:absolute;width:min(78vw,760px);height:min(78vw,760px);border:1px solid #d5ffe51b;border-radius:50%;box-shadow:0 0 100px #57d69c0b,inset 0 0 100px #57d69c0b}.hero-inner{position:relative;max-width:850px}.eyebrow,.kicker{font-size:10px;letter-spacing:.36em;color:var(--mint);text-transform:uppercase}.hero h1{font:clamp(64px,14vw,156px)/.82 var(--serif);font-weight:400;letter-spacing:-.055em;margin:28px 0 22px;text-shadow:0 0 45px #9cebd033}.hero h1 span{display:block;color:var(--mint);font-style:italic;font-size:.55em;letter-spacing:.01em;margin-top:18px}.hero p,.sub{color:var(--muted);font-size:clamp(14px,2vw,18px);line-height:1.9;max-width:670px;margin:20px auto}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:35px}.btn{border:1px solid #b5f2d45c;background:#c8ffe00d;color:var(--ink);padding:14px 22px;border-radius:999px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;transition:.25s}.btn.primary{background:var(--mint);color:#082016;border-color:var(--mint);font-weight:800}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 40px #9cebd024}.countdown{display:flex;justify-content:center;gap:12px;margin:42px auto 0}.timebox{border:1px solid var(--line);background:#05140f9c;border-radius:14px;padding:12px 16px;min-width:72px}.timebox b{display:block;font:32px var(--serif);color:var(--mint)}.timebox small{font-size:8px;letter-spacing:.2em;color:var(--muted)}.section{padding:105px 0;position:relative}.section-head{text-align:center;margin:0 auto 48px;max-width:760px}.section h2{font:clamp(38px,7vw,72px)/1.02 var(--serif);font-weight:400;margin:14px 0}.section .sub{max-width:720px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}.stat{padding:28px 18px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#10291eaa,#07150f99);text-align:center}.stat b{font:clamp(32px,5vw,52px) var(--serif);color:var(--mint)}.stat span{display:block;color:var(--muted);font-size:10px;letter-spacing:.17em;text-transform:uppercase;margin-top:9px}.memoryline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.memory{border:1px solid var(--line);border-radius:18px;padding:25px;background:#07170fbb;min-height:190px}.memory .num{font:38px var(--serif);color:#b4f2d1}.memory h3{font:24px var(--serif);font-weight:400;margin:14px 0 8px}.memory p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}.rollcall{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:24px;align-items:center}.stage{min-height:600px;border:1px solid #d4ffdf28;border-radius:28px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#16412d 0,#071b12 55%,#04100c 100%);box-shadow:inset 0 0 80px #9cebd00b}.stage:before,.stage:after{content:'';position:absolute;border:1px solid #d8ffdf16;border-radius:50%;width:82%;aspect-ratio:1}.stage:after{width:64%;animation:orbit 30s linear infinite}@keyframes orbit{to{transform:rotate(360deg)}}.member-slide{position:relative;z-index:1;text-align:center;width:min(90%,460px);padding:45px 20px;opacity:1;transform:translateY(0);transition:opacity .55s,transform .55s}.member-slide.out{opacity:0;transform:translateY(20px) scale(.97)}.portrait{width:clamp(150px,22vw,220px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:2px solid #caffdfaa;box-shadow:0 0 0 12px #9cebd00a,0 0 75px #6fffc14a;background:#10291e}.member-name{font:clamp(30px,5vw,48px) var(--serif);margin:24px 0 12px}.identity-strip{display:block;width:min(100%,390px);height:auto;max-height:68px;object-fit:contain;margin:8px auto;border-radius:6px}.member-count{font-size:10px;letter-spacing:.25em;color:#a6c1b2;margin-top:25px}.stage-controls{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:18px}.round{width:54px;height:54px;border-radius:50%;border:1px solid #b9f1d45c;background:#071a12;color:var(--mint);font-size:20px}.round:hover{background:#123d2b}.stage-count{color:var(--muted);font-size:12px;letter-spacing:.16em;min-width:100px;text-align:center}.sidepanel{border:1px solid var(--line);border-radius:20px;background:#06140eaa;padding:20px}.sidepanel h3{font:26px var(--serif);font-weight:400;margin:0 0 8px}.sidepanel p{font-size:12px;color:var(--muted);line-height:1.7}.roll-progress{height:3px;background:#ffffff14;border-radius:9px;overflow:hidden;margin:16px 0}.roll-progress i{display:block;height:100%;width:0;background:var(--mint);transition:width .25s}.mini-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;max-height:270px;overflow:auto;padding:4px}.mini{border:1px solid #d9ffdf28;background:#07170f;border-radius:50%;padding:3px;aspect-ratio:1;overflow:hidden}.mini img{width:100%;height:100%;object-fit:cover;border-radius:50%}.mini.active{border:2px solid var(--mint);box-shadow:0 0 18px #9cebd05a}.archive-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.archive-card{border:1px solid var(--line);border-radius:16px;background:#06160f;padding:12px 8px;text-align:center;transition:.25s;min-width:0}.archive-card:hover{transform:translateY(-4px);border-color:#9cebd078;background:#0b241a}.archive-card img.avatar-small{width:64px;height:64px;border-radius:50%;object-fit:cover;border:1px solid #b5f2d48a}.archive-card .card-label{font-size:9px;letter-spacing:.14em;color:#a6c7b5;margin-top:9px}.archive-card .card-name{font-size:11px;color:#edf7ef;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:5px}.searchrow{display:flex;justify-content:center;gap:10px;margin:0 auto 24px;max-width:520px}.searchrow input{width:100%;background:#07170f;border:1px solid var(--line);border-radius:999px;padding:13px 18px;color:white;outline:none}.searchrow input:focus{border-color:var(--mint)}.letter-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.letter{border:1px solid var(--line);border-radius:20px;padding:24px;background:#07170f}.letter h3{font:26px var(--serif);font-weight:400;margin:0 0 6px}.letter p{color:var(--muted);font-size:12px}.field{width:100%;margin:7px 0;background:#030d09;border:1px solid var(--line);border-radius:12px;padding:13px;color:white;outline:none}.field:focus{border-color:var(--mint)}textarea.field{min-height:110px;resize:vertical}.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:25px 0}.note{border:1px solid var(--line);border-radius:15px;padding:18px;background:#091b13}.note blockquote{margin:0 0 14px;font:20px/1.35 var(--serif)}.note small{color:var(--mint);font-size:10px;letter-spacing:.1em}.tree-wrap{border:1px solid #d5ffdf25;border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#123b2a 0,#06170f 50%,#020805 100%);padding:18px;position:relative}.tree-heading{text-align:center;position:relative;z-index:2;padding:22px 0 0}.tree-heading h3{font:clamp(32px,6vw,64px) var(--serif);font-weight:400;letter-spacing:.08em;margin:0}.tree-heading p{font-size:10px;letter-spacing:.25em;color:var(--muted)}#treeSvg{display:block;width:100%;height:auto;max-height:1000px;overflow:visible}.branch-hit{cursor:pointer}.branch-hit:focus{outline:none}.branch-hit:hover .leaf{fill:#fff;filter:drop-shadow(0 0 8px #fff)}.leaf{fill:#eafff1;stroke:#9fe8c4;stroke-width:1.2;filter:drop-shadow(0 0 4px #baffd8);transition:.2s}.tree-note{text-align:center;color:#a5b7aa;font-size:12px;line-height:1.8;max-width:760px;margin:22px auto 0}.tree-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px}.finale{padding:120px 0 150px;text-align:center}.finale h2{font:clamp(52px,10vw,112px)/.9 var(--serif);font-weight:400;margin:24px 0}.finale h2 span{color:var(--mint);font-style:italic}.footer{border-top:1px solid var(--line);padding:28px 0 40px;color:#7f9989;font-size:9px;letter-spacing:.16em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.modal{position:fixed;inset:0;background:#020805ed;z-index:50;display:none;place-items:center;padding:20px;backdrop-filter:blur(12px)}.modal.open{display:grid}.modal-card{position:relative;width:min(100%,520px);border:1px solid #caffdf4a;border-radius:26px;padding:28px;text-align:center;background:radial-gradient(ellipse at 50% 20%,#17422d,#07170f 70%);box-shadow:0 0 100px #4bd89b19}.modal-card .portrait{width:150px}.modal-close{position:absolute;right:14px;top:14px;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:#0b2117;color:white;font-size:20px}.modal-card .member-name{font-size:32px}.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#c9ffe1;color:#052016;padding:12px 20px;border-radius:999px;font-size:12px;z-index:80;display:none;box-shadow:0 10px 40px #0008}.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}.reduce-motion *{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+:root{--bg:#030907;--panel:#071a13;--panel2:#0b241a;--ink:#f3f8f3;--muted:#a6b8ad;--mint:#9cebd0;--gold:#e4d7b6;--line:#c8f5de25;--white:#f5fff8;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}body{margin:0;background:radial-gradient(ellipse at 50% 12%,#123b2b 0,#071a12 38%,#030907 82%);color:var(--ink);font-family:var(--sans);overflow-x:hidden}body.lock{overflow:hidden}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}.grain{position:fixed;inset:0;pointer-events:none;z-index:8;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}.stars{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background-image:radial-gradient(#e9fff4 1px,transparent 1px),radial-gradient(#a6e8c9 1px,transparent 1px);background-size:83px 83px,131px 131px;background-position:0 0,38px 55px;animation:starDrift 70s linear infinite}@keyframes starDrift{to{background-position:500px 700px,-350px 450px}}#fireworks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:.58}.shell{position:relative;z-index:3;max-width:1180px;margin:auto;padding:0 24px}.topbar{height:70px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:#04100ce8;backdrop-filter:blur(16px);padding:0 max(24px,calc((100vw - 1180px)/2));}.brand{font-size:11px;letter-spacing:.3em;color:var(--mint);font-weight:750}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{font-size:10px;letter-spacing:.15em;color:#d0dfd5;text-transform:uppercase}.navlinks a:hover{color:var(--mint)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:50%;width:40px;height:40px}.hero{min-height:calc(100svh - 70px);display:grid;place-items:center;text-align:center;padding:80px 0 95px;position:relative}.hero:before{content:'';position:absolute;width:min(78vw,760px);height:min(78vw,760px);border:1px solid #d5ffe51b;border-radius:50%;box-shadow:0 0 100px #57d69c0b,inset 0 0 100px #57d69c0b}.hero-inner{position:relative;max-width:850px}.eyebrow,.kicker{font-size:10px;letter-spacing:.36em;color:var(--mint);text-transform:uppercase}.hero h1{font:clamp(64px,14vw,156px)/.82 var(--serif);font-weight:400;letter-spacing:-.055em;margin:28px 0 22px;text-shadow:0 0 45px #9cebd033}.hero h1 span{display:block;color:var(--mint);font-style:italic;font-size:.55em;letter-spacing:.01em;margin-top:18px}.hero p,.sub{color:var(--muted);font-size:clamp(14px,2vw,18px);line-height:1.9;max-width:670px;margin:20px auto}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:35px}.btn{border:1px solid #b5f2d45c;background:#c8ffe00d;color:var(--ink);padding:14px 22px;border-radius:999px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;transition:.25s}.btn.primary{background:var(--mint);color:#082016;border-color:var(--mint);font-weight:800}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 40px #9cebd024}.countdown{display:flex;justify-content:center;gap:12px;margin:42px auto 0}.timebox{border:1px solid var(--line);background:#05140f9c;border-radius:14px;padding:12px 16px;min-width:72px}.timebox b{display:block;font:32px var(--serif);color:var(--mint)}.timebox small{font-size:8px;letter-spacing:.2em;color:var(--muted)}.section{padding:105px 0;position:relative}.section-head{text-align:center;margin:0 auto 48px;max-width:760px}.section h2{font:clamp(38px,7vw,72px)/1.02 var(--serif);font-weight:400;margin:14px 0}.section .sub{max-width:720px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}.stat{padding:28px 18px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#10291eaa,#07150f99);text-align:center}.stat b{font:clamp(32px,5vw,52px) var(--serif);color:var(--mint)}.stat span{display:block;color:var(--muted);font-size:10px;letter-spacing:.17em;text-transform:uppercase;margin-top:9px}.memoryline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.memory{border:1px solid var(--line);border-radius:18px;padding:25px;background:#07170fbb;min-height:190px}.memory .num{font:38px var(--serif);color:#b4f2d1}.memory h3{font:24px var(--serif);font-weight:400;margin:14px 0 8px}.memory p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}.rollcall{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:24px;align-items:center}.stage{min-height:600px;border:1px solid #d4ffdf28;border-radius:28px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#16412d 0,#071b12 55%,#04100c 100%);box-shadow:inset 0 0 80px #9cebd00b}.stage:before,.stage:after{content:'';position:absolute;border:1px solid #d8ffdf16;border-radius:50%;width:82%;aspect-ratio:1}.stage:after{width:64%;animation:orbit 30s linear infinite}@keyframes orbit{to{transform:rotate(360deg)}}.member-slide{position:relative;z-index:1;text-align:center;width:min(90%,460px);padding:45px 20px;opacity:1;transform:translateY(0);transition:opacity .55s,transform .55s}.member-slide.out{opacity:0;transform:translateY(20px) scale(.97)}.portrait{width:clamp(150px,22vw,220px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:2px solid #caffdfaa;box-shadow:0 0 0 12px #9cebd00a,0 0 75px #6fffc14a;background:#10291e}.member-name{font:clamp(30px,5vw,48px) var(--serif);margin:24px 0 12px}.identity-strip{display:block;width:min(100%,390px);height:auto;max-height:68px;object-fit:contain;margin:8px auto;border-radius:6px}.member-count{font-size:10px;letter-spacing:.25em;color:#a6c1b2;margin-top:25px}.stage-controls{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:18px}.round{width:54px;height:54px;border-radius:50%;border:1px solid #b9f1d45c;background:#071a12;color:var(--mint);font-size:20px}.round:hover{background:#123d2b}.stage-count{color:var(--muted);font-size:12px;letter-spacing:.16em;min-width:100px;text-align:center}.sidepanel{border:1px solid var(--line);border-radius:20px;background:#06140eaa;padding:20px}.sidepanel h3{font:26px var(--serif);font-weight:400;margin:0 0 8px}.sidepanel p{font-size:12px;color:var(--muted);line-height:1.7}.roll-progress{height:3px;background:#ffffff14;border-radius:9px;overflow:hidden;margin:16px 0}.roll-progress i{display:block;height:100%;width:0;background:var(--mint);transition:width .25s}.mini-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;max-height:270px;overflow:auto;padding:4px}.mini{border:1px solid #d9ffdf28;background:#07170f;border-radius:50%;padding:3px;aspect-ratio:1;overflow:hidden}.mini img{width:100%;height:100%;object-fit:cover;border-radius:50%}.mini.active{border:2px solid var(--mint);box-shadow:0 0 18px #9cebd05a}.archive-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.archive-card{border:1px solid var(--line);border-radius:16px;background:#06160f;padding:12px 8px;text-align:center;transition:.25s;min-width:0}.archive-card:hover{transform:translateY(-4px);border-color:#9cebd078;background:#0b241a}.archive-card img.avatar-small{width:64px;height:64px;border-radius:50%;object-fit:cover;border:1px solid #b5f2d48a}.archive-card .card-label{font-size:9px;letter-spacing:.14em;color:#a6c7b5;margin-top:9px}.archive-card .card-name{font-size:11px;color:#edf7ef;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:5px}.searchrow{display:flex;justify-content:center;gap:10px;margin:0 auto 24px;max-width:520px}.searchrow input{width:100%;background:#07170f;border:1px solid var(--line);border-radius:999px;padding:13px 18px;color:white;outline:none}.searchrow input:focus{border-color:var(--mint)}.letter-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.letter{border:1px solid var(--line);border-radius:20px;padding:24px;background:#07170f}.letter h3{font:26px var(--serif);font-weight:400;margin:0 0 6px}.letter p{color:var(--muted);font-size:12px}.field{width:100%;margin:7px 0;background:#030d09;border:1px solid var(--line);border-radius:12px;padding:13px;color:white;outline:none}.field:focus{border-color:var(--mint)}textarea.field{min-height:110px;resize:vertical}.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:25px 0}.note{border:1px solid var(--line);border-radius:15px;padding:18px;background:#091b13}.note blockquote{margin:0 0 14px;font:20px/1.35 var(--serif)}.note small{color:var(--mint);font-size:10px;letter-spacing:.1em}.tree-wrap{border:1px solid #b9eaff36;border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at 50% 15%,#193e58 0,#0a2032 35%,#061421 69%,#020811 100%);padding:18px;position:relative;box-shadow:inset 0 0 100px #9bdfff0d,0 24px 80px #0005}.tree-wrap:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 18%,#e0f9ff13,transparent 38%),radial-gradient(ellipse at 50% 75%,#65b9e90a,transparent 54%)}.tree-heading,#treeSvg,.tree-actions{position:relative;z-index:1}.tree-heading{text-align:center;position:relative;z-index:2;padding:22px 0 0}.tree-heading h3{font:clamp(32px,6vw,64px) var(--serif);font-weight:400;letter-spacing:.08em;margin:0}.tree-heading p{font-size:10px;letter-spacing:.25em;color:var(--muted)}#treeSvg{display:block;width:100%;height:auto;max-height:1000px;overflow:visible}.branch-hit{cursor:pointer}.branch-hit:focus{outline:none}.branch-hit:hover .leaf{fill:#fff;filter:drop-shadow(0 0 8px #fff)}.tree-person{cursor:pointer;outline:none}.tree-person .portrait-halo{transition:opacity .2s, r .2s}.tree-person:hover .portrait-halo,.tree-person:focus .portrait-halo{opacity:.52}.tree-person:hover .portrait-ring,.tree-person:focus .portrait-ring{stroke:#ffffff;stroke-width:3}.tree-person:focus .portrait-ring{filter:drop-shadow(0 0 8px #c9f4ff)}.tree-tip-leaf{pointer-events:none}.leaf{fill:#eafff1;stroke:#9fe8c4;stroke-width:1.2;filter:drop-shadow(0 0 4px #baffd8);transition:.2s}#treeSvg:fullscreen{width:100vw;height:100vh;max-height:none;background:radial-gradient(ellipse at 50% 15%,#193e58 0,#0a2032 35%,#061421 69%,#020811 100%);object-fit:contain}.tree-note{text-align:center;color:#a5b7aa;font-size:12px;line-height:1.8;max-width:760px;margin:22px auto 0}.tree-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px}.finale{padding:120px 0 150px;text-align:center}.finale h2{font:clamp(52px,10vw,112px)/.9 var(--serif);font-weight:400;margin:24px 0}.finale h2 span{color:var(--mint);font-style:italic}.footer{border-top:1px solid var(--line);padding:28px 0 40px;color:#7f9989;font-size:9px;letter-spacing:.16em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.modal{position:fixed;inset:0;background:#020805ed;z-index:50;display:none;place-items:center;padding:20px;backdrop-filter:blur(12px)}.modal.open{display:grid}.modal-card{position:relative;width:min(100%,520px);border:1px solid #caffdf4a;border-radius:26px;padding:28px;text-align:center;background:radial-gradient(ellipse at 50% 20%,#17422d,#07170f 70%);box-shadow:0 0 100px #4bd89b19}.modal-card .portrait{width:150px}.modal-close{position:absolute;right:14px;top:14px;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:#0b2117;color:white;font-size:20px}.modal-card .member-name{font-size:32px}.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#c9ffe1;color:#052016;padding:12px 20px;border-radius:999px;font-size:12px;z-index:80;display:none;box-shadow:0 10px 40px #0008}.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}.reduce-motion *{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 @media(max-width:850px){.rollcall{grid-template-columns:1fr}.sidepanel{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sidepanel h3,.sidepanel p,.roll-progress{grid-column:1/-1}.mini-grid{max-height:170px}.archive-grid{grid-template-columns:repeat(4,1fr)}.memoryline{grid-template-columns:1fr 1fr}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#04100cf7;padding:18px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}}
 @media(max-width:560px){.shell{padding:0 16px}.hero{padding:60px 0 80px;min-height:calc(100svh - 70px)}.countdown{gap:6px}.timebox{min-width:62px;padding:10px 8px}.timebox b{font-size:27px}.section{padding:76px 0}.stats{grid-template-columns:1fr}.memoryline{grid-template-columns:1fr}.stage{min-height:500px;border-radius:22px}.sidepanel{grid-template-columns:1fr}.mini-grid{grid-template-columns:repeat(8,1fr);max-height:130px}.archive-grid{grid-template-columns:repeat(3,1fr);gap:8px}.archive-card{padding:9px 5px}.archive-card img.avatar-small{width:52px;height:52px}.letter-grid{grid-template-columns:1fr}.wall{grid-template-columns:1fr}.tree-wrap{padding:6px;border-radius:18px}.tree-heading h3{font-size:29px}.tree-heading p{font-size:8px}.footer{font-size:8px}.navlinks a{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
@@ -176,7 +176,7 @@
 <div class="section-head" style="margin-top:60px"><div class="kicker">Words from the people</div><h2>The wish wall.</h2><p class="sub">Every card shows just a name and a message.</p></div>
 <div class="wall" id="wall" aria-live="polite"></div>
 </section>
-<section class="section reveal" id="tree"><div class="section-head"><h2>One tree. Every branch.</h2><p class="sub">A great white branching tree — not a diagram, but a living monument to the people who crossed paths here. Each glowing leaf opens a member's profile.</p></div><div class="tree-wrap"><div class="tree-heading"><h3>THE SILVERLAKE TREE</h3><p>233 MEMBERS · ONE SHARED STORY</p></div><svg id="treeSvg" viewBox="0 0 1400 1500" role="img" aria-label="A luminous branching tree representing the Silverlake members"></svg><div class="tree-actions"><button class="btn primary" id="treeFullscreen">VIEW THE TREE FULLSCREEN</button><button class="btn" id="treeZoom">ZOOM INTO THE BRANCHES</button></div></div></section>
+<section class="section reveal" id="tree"><div class="section-head"><h2>One tree. Every branch.</h2><p class="sub">A celestial tree of light, with every member's portrait resting on a living branch. Select a portrait to open their profile.</p></div><div class="tree-wrap"><div class="tree-heading"><h3>THE SILVERLAKE TREE</h3><p>189 MEMBERS · ONE SHARED STORY</p></div><svg id="treeSvg" viewBox="0 0 1400 1850" role="group" aria-label="The Silverlake celestial tree with one portrait for every member"></svg><div class="tree-actions"><button class="btn primary" id="treeFullscreen">VIEW THE TREE FULLSCREEN</button><button class="btn" id="treeZoom">ZOOM INTO THE BRANCHES</button></div></div></section>
 <section class="finale reveal"><div class="eyebrow">To every face, every name, every memory</div><h2>Here's to <span>2027,</span><br>Silverlake.</h2><p class="sub">May we find new reasons to laugh, new stories to tell, and a little more kindness in every branch.</p><div class="kicker">✦ HAPPY NEW YEAR · 2027 ✦</div><div class="actions"><a class="btn primary" href="#home">BACK TO THE BEGINNING ↑</a></div></section><footer class="footer"><span>© SILVERLAKE · NEW YEAR TIME CAPSULE</span><span>Made for the people who made the year.</span></footer></main>
 <div class="modal" id="profileModal" role="dialog" aria-modal="true" aria-label="Member profile"><div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close">×</button><img class="portrait" id="modalAvatar" src="" alt=""><div class="member-name" id="modalName"></div><img class="identity-strip" id="modalNameStrip" alt="Original Telegram display name" hidden><img class="identity-strip" id="modalUserStrip" alt="Original Telegram username" hidden><div class="member-count" id="modalCount"></div></div></div><div class="toast" id="toast"></div>
 <script src="./supabase-config.js?v=2"></script><script>
@@ -259,92 +259,326 @@ wishForm.addEventListener('submit',async e=>{
 loadWishes();
 // Countdown to local midnight on 1 January 2027.
 function countdown(){const end=new Date(2027,0,1,0,0,0).getTime(),d=Math.max(0,end-Date.now()),vals=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>$(id).textContent=String(vals[i]).padStart(2,'0'));if(d===0)$('countdown').innerHTML='<div class="kicker">✦ THE YEAR IS HERE · HAPPY 2027 ✦</div>'}countdown();setInterval(countdown,1000);
-// Cinematic tree: recursive white branches + 233 glowing leaf nodes.
-const svg=$('treeSvg'),NS='http://www.w3.org/2000/svg';function el(tag,attrs,parent=svg){const n=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));parent.append(n);return n}const defs=el('defs',{});const bark=el('linearGradient',{id:'bark',x1:'0',y1:'0',x2:'1',y2:'0'},defs);el('stop',{offset:'0%','stop-color':'#718f7e'},bark);el('stop',{offset:'45%','stop-color':'#f3fff6'},bark);el('stop',{offset:'100%','stop-color':'#a7d9bb'},bark);const glow=el('filter',{id:'treeGlow',x:'-80%',y:'-80%',width:'260%',height:'260%'},defs);el('feGaussianBlur',{stdDeviation:'4',result:'blur'},glow);const merge=el('feMerge',{},glow);el('feMergeNode',{in:'blur'},merge);el('feMergeNode',{in:'SourceGraphic'},merge);const soft=el('filter',{id:'softGlow',x:'-100%',y:'-100%',width:'300%',height:'300%'},defs);el('feGaussianBlur',{stdDeviation:'10'},soft);
-// trunk and roots
-el('path',{d:'M700 1430 C665 1320 700 1240 685 1150 C665 1040 720 955 690 860 C665 760 710 670 700 570 C690 470 700 360 700 245',fill:'none',stroke:'#c9f8dc','stroke-width':'38','stroke-linecap':'round',opacity:'.16',filter:'url(#softGlow)'});el('path',{d:'M700 1430 C665 1320 700 1240 685 1150 C665 1040 720 955 690 860 C665 760 710 670 700 570 C690 470 700 360 700 245',fill:'none',stroke:'url(#bark)','stroke-width':'19','stroke-linecap':'round',filter:'url(#treeGlow)'});
-// broad roots
-for(let s of [-1,1])for(let j=0;j<4;j++){let end=700+s*(100+j*75),y=1440+j*7;el('path',{d:`M700 1380 Q${700+s*55} 1435 ${end} ${y}`,fill:'none',stroke:'#d9ffea','stroke-width':(9-j*1.5),'stroke-linecap':'round',opacity:'.7',filter:'url(#treeGlow)'})}
-// deterministic branch recursion creates an organic, dense canopy.
-let branchEnds=[];function grow(x,y,angle,len,depth,seed){const x2=x+Math.sin(angle)*len,y2=y-Math.cos(angle)*len;const bend=(Math.sin(seed*12.9898)*.5)*len*.12;const cx=(x+x2)/2+bend,cy=(y+y2)/2;const width=Math.max(1.2,depth*2.15);el('path',{d:`M${x} ${y} Q${cx} ${cy} ${x2} ${y2}`,fill:'none',stroke:depth>3?'#eafff1':'#c8f3d9','stroke-width':width,'stroke-linecap':'round',opacity:Math.min(.95,.48+depth*.09),filter:depth>4?'url(#treeGlow)':''});if(depth<=1){branchEnds.push({x:x2,y:y2,angle,seed});return}const spread=.27+((Math.sin(seed*4.3)+1)/2)*.28;const split=depth>5?3:2;for(let j=0;j<split;j++){const offset=split===3?(j-1)*spread:(j===0?-spread:spread);grow(x2,y2,angle+offset,len*(.69+(Math.sin(seed+j*2)*.04)),depth-1,seed*1.71+j+.7)}if(depth<4)branchEnds.push({x:x2,y:y2,angle,seed})}
-// Main boughs rise from trunk at multiple heights.
-for(let s of [-1,1]){for(let j=0;j<6;j++){let y=1160-j*145,angle=s*(.38+j*.105),len=260+j*35;grow(700+s*(j*8),y,angle,len,6,j*4+(s>0?1:2))}}
-// Additional upper crown branches for an expansive, tree-like silhouette.
-for(let s of [-1,1])for(let j=0;j<4;j++){grow(700+s*10,600-j*80,s*(.12+j*.14),210+j*32,5,50+j*3+(s>0?1:0))}
-// 233 leaves distributed in the natural canopy envelope; each opens its member card when captured.
-function rng(n){let x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)}const canopy=[];for(let i=0;i<233;i++){let side=i%2?1:-1,band=Math.floor(i/2),row=band%17,col=Math.floor(band/17);let y=260+row*62+rng(i+2)*34;let spread=120+row*25;let x=700+side*(spread+col*24+rng(i+10)*45);x=Math.max(80,Math.min(1320,x));canopy.push({x,y,side,i})}
+// CELESTIAL SILVERLAKE TREE — branches first, portraits attached to real branch curves.
+const svg = $('treeSvg');
+const NS = 'http://www.w3.org/2000/svg';
+svg.setAttribute('viewBox', '0 0 1400 1850');
+svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+svg.setAttribute('role', 'group');
+svg.setAttribute('aria-label', 'The Silverlake celestial tree with one portrait for every member');
+svg.innerHTML = '';
 
-canopy.forEach((p, i) => {
-  const g = el('g', {
-    class: 'branch-hit',
-    tabindex: '0',
-    role: 'button',
-    'aria-label': i < members.length
-      ? 'Open ' + textFor(members[i])
-      : 'Unlisted Silverlake member'
+function el(tag, attrs, parent = svg) {
+  const node = document.createElementNS(NS, tag);
+  Object.entries(attrs).forEach(([key, value]) => node.setAttribute(key, String(value)));
+  parent.appendChild(node);
+  return node;
+}
+function rng(n) {
+  const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
+  return x - Math.floor(x);
+}
+
+const defs = el('defs', {});
+const trunkGradient = el('linearGradient', {
+  id: 'celestialTrunk', x1: '0', y1: '0', x2: '0', y2: '1'
+}, defs);
+el('stop', { offset: '0%', 'stop-color': '#a7e8ff' }, trunkGradient);
+el('stop', { offset: '38%', 'stop-color': '#ffffff' }, trunkGradient);
+el('stop', { offset: '70%', 'stop-color': '#e5fbff' }, trunkGradient);
+el('stop', { offset: '100%', 'stop-color': '#8ed4ed' }, trunkGradient);
+
+const branchGradient = el('linearGradient', {
+  id: 'celestialBranch', x1: '0', y1: '0', x2: '1', y2: '0'
+}, defs);
+el('stop', { offset: '0%', 'stop-color': '#8dc9e7' }, branchGradient);
+el('stop', { offset: '48%', 'stop-color': '#f5ffff' }, branchGradient);
+el('stop', { offset: '100%', 'stop-color': '#a7dff2' }, branchGradient);
+
+const crownBloom = el('radialGradient', { id: 'crownBloom' }, defs);
+el('stop', { offset: '0%', 'stop-color': '#edffff', 'stop-opacity': '.44' }, crownBloom);
+el('stop', { offset: '42%', 'stop-color': '#83d7ff', 'stop-opacity': '.15' }, crownBloom);
+el('stop', { offset: '100%', 'stop-color': '#6ebde8', 'stop-opacity': '0' }, crownBloom);
+
+const halo = el('filter', { id: 'treeHalo', x: '-100%', y: '-100%', width: '300%', height: '300%' }, defs);
+el('feGaussianBlur', { stdDeviation: '15', result: 'blur' }, halo);
+const branchGlow = el('filter', { id: 'branchGlow', x: '-90%', y: '-90%', width: '280%', height: '280%' }, defs);
+el('feGaussianBlur', { stdDeviation: '4.5', result: 'blur' }, branchGlow);
+const portraitGlow = el('filter', { id: 'portraitGlow', x: '-100%', y: '-100%', width: '300%', height: '300%' }, defs);
+el('feGaussianBlur', { stdDeviation: '5', result: 'blur' }, portraitGlow);
+const leafGlow = el('filter', { id: 'leafGlow', x: '-120%', y: '-120%', width: '340%', height: '340%' }, defs);
+el('feGaussianBlur', { stdDeviation: '3', result: 'blur' }, leafGlow);
+
+// Deep-blue celestial atmosphere and a soft crown of light.
+el('ellipse', {
+  cx: 700, cy: 440, rx: 650, ry: 510,
+  fill: 'url(#crownBloom)'
+});
+for (let i = 0; i < 76; i++) {
+  const x = 28 + rng(i + 11) * 1344;
+  const y = 55 + rng(i + 91) * 1510;
+  const radius = 0.8 + rng(i + 191) * 1.65;
+  el('circle', {
+    cx: x, cy: y, r: radius,
+    fill: i % 5 === 0 ? '#bceeff' : '#f1ffff',
+    opacity: 0.12 + rng(i + 31) * 0.34
   });
+}
+// Barely visible light rays behind the crown, not over the portraits.
+for (let i = 0; i < 23; i++) {
+  const endX = 45 + rng(i + 501) * 1310;
+  const endY = 30 + rng(i + 601) * 470;
+  el('path', {
+    d: `M700 255 Q${(700 + endX) / 2} ${Math.min(190, endY)} ${endX} ${endY}`,
+    fill: 'none', stroke: '#c9f3ff', 'stroke-width': 1,
+    opacity: 0.035 + rng(i + 701) * 0.035
+  });
+}
 
-  if (i < members.length) {
-    const m = members[i];
-    const radius = 25;
-    const clipId = 'memberClip' + i;
-
-    const clip = el('clipPath', { id: clipId }, defs);
-    el('circle', {
-      cx: p.x, cy: p.y, r: radius - 2
-    }, clip);
-
-    el('circle', {
-      cx: p.x, cy: p.y, r: radius + 5,
-      fill: '#071a12',
-      stroke: '#d5ffe8',
-      'stroke-width': '3',
-      filter: 'url(#treeGlow)'
-    }, g);
-
-    el('image', {
-      href: m.avatar,
-      x: p.x - radius,
-      y: p.y - radius,
-      width: radius * 2,
-      height: radius * 2,
-      preserveAspectRatio: 'xMidYMid slice',
-      'clip-path': 'url(#' + clipId + ')'
-    }, g);
-
-    el('circle', {
-      cx: p.x, cy: p.y, r: radius - 2,
-      fill: 'none',
-      stroke: '#eafff1',
-      'stroke-width': '1.5'
-    }, g);
-
-    g.addEventListener('click', () => openProfile(i));
-
-    g.addEventListener('keydown', e => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        openProfile(i);
-      }
-    });
-  } else {
-    const rot = p.side * 32;
-
-    el('path', {
-      class: 'leaf',
-      d: `M ${p.x-14} ${p.y}
-          C ${p.x-7} ${p.y-10} ${p.x+8} ${p.y-9} ${p.x+14} ${p.y}
-          C ${p.x+6} ${p.y+10} ${p.x-8} ${p.y+9} ${p.x-14} ${p.y} Z`,
-      transform: `rotate(${rot} ${p.x} ${p.y})`
-    }, g);
-
-    g.addEventListener('click', () =>
-      toast('This branch is reserved for a member whose individual profile was not captured.')
-    );
-  }
+// The central trunk: a broad halo, a luminous body and a bright inner core.
+const trunkPath = 'M700 1815 C650 1710 748 1600 700 1480 C654 1360 742 1260 694 1145 C652 1030 738 930 692 815 C654 700 724 600 700 492 C680 400 714 314 700 218';
+el('path', {
+  d: trunkPath, fill: 'none', stroke: '#8edcff',
+  'stroke-width': 116, 'stroke-linecap': 'round', opacity: '.19', filter: 'url(#treeHalo)'
+});
+el('path', {
+  d: trunkPath, fill: 'none', stroke: 'url(#celestialTrunk)',
+  'stroke-width': 34, 'stroke-linecap': 'round', opacity: '.98', filter: 'url(#branchGlow)'
+});
+el('path', {
+  d: trunkPath, fill: 'none', stroke: '#ffffff',
+  'stroke-width': 8, 'stroke-linecap': 'round', opacity: '.96'
+});
+// Roots spreading gently into the ground.
+[
+  'M700 1770 C650 1792 600 1815 500 1818',
+  'M700 1775 C748 1800 810 1815 900 1820',
+  'M695 1780 C670 1815 640 1828 590 1840',
+  'M705 1780 C730 1815 770 1830 820 1840'
+].forEach((d, i) => {
+  el('path', { d, fill: 'none', stroke: '#dffaff', 'stroke-width': 8 - i, 'stroke-linecap': 'round', opacity: '.7', filter: 'url(#branchGlow)' });
 });
 
-$('treeFullscreen').onclick=()=>{const box=$('treeSvg');if(box.requestFullscreen)box.requestFullscreen().catch(()=>toast('Fullscreen is unavailable in this browser.'))};$('treeZoom').onclick=()=>{treeScale=treeScale===1?1.5:1;svg.style.transform=`scale(${treeScale})`;svg.style.transformOrigin='center top';svg.style.transition='transform .5s';$('treeZoom').textContent=treeScale===1?'ZOOM INTO THE BRANCHES':'RESET TREE VIEW'};
+// Actual curved branch segments are recorded as they are drawn. Portraits are
+// later sampled directly from these curves, so no portrait is placed in a grid.
+const branchSegments = [];
+const branchTips = [];
+function growBranch(x, y, angle, length, depth, seed, side) {
+  const x2 = x + Math.sin(angle) * length;
+  const y2 = y - Math.cos(angle) * length;
+  const bend = Math.sin(seed * 12.9898) * length * 0.15;
+  const cx = (x + x2) / 2 + bend;
+  const cy = (y + y2) / 2 - length * (0.055 + rng(seed + 47) * 0.055);
+  const d = `M${x.toFixed(2)} ${y.toFixed(2)} Q${cx.toFixed(2)} ${cy.toFixed(2)} ${x2.toFixed(2)} ${y2.toFixed(2)}`;
+  const width = 1.1 + depth * 1.22;
+  const opacity = 0.56 + depth * 0.075;
+
+  el('path', {
+    d, fill: 'none', stroke: '#8ddcff',
+    'stroke-width': width * 2.45, 'stroke-linecap': 'round',
+    opacity: 0.105 + depth * 0.012, filter: 'url(#branchGlow)'
+  });
+  el('path', {
+    d, fill: 'none', stroke: 'url(#celestialBranch)',
+    'stroke-width': width, 'stroke-linecap': 'round', opacity
+  });
+  branchSegments.push({ x, y, cx, cy, x2, y2, depth, side, seed, length });
+
+  if (depth <= 0) {
+    branchTips.push({ x: x2, y: y2, angle, seed, side });
+    return;
+  }
+  // One child turns gently back toward the trunk; the other reaches farther
+  // outward. This creates genuine forks instead of parallel fan-shaped lines.
+  const spread = 0.12 + rng(seed * 4.3) * 0.19;
+  const inwardAngle = angle - side * spread * (0.42 + rng(seed + 13) * 0.18);
+  const outwardAngle = angle + side * spread * (0.72 + rng(seed + 29) * 0.42);
+  const childAngles = [inwardAngle, outwardAngle];
+  for (let j = 0; j < childAngles.length; j++) {
+    const childAngle = side * Math.max(0.12, Math.min(1.49, Math.abs(childAngles[j])));
+    const childLength = length * (0.65 + rng(seed + j * 7.7) * 0.055);
+    growBranch(x2, y2, childAngle, childLength, depth - 1, seed * 1.71 + j + 0.7, side);
+  }
+
+  // Delicate side shoots grow from the middle of larger boughs, not just
+  // from their tips. This gives the canopy its layered, tree-like silhouette.
+  if (depth >= 4 && rng(seed + 109) > 0.34) {
+    const t = 0.61, mt = 1 - t;
+    const sx = mt * mt * x + 2 * mt * t * cx + t * t * x2;
+    const sy = mt * mt * y + 2 * mt * t * cy + t * t * y2;
+    const twigAngle = angle + side * (0.24 + rng(seed + 113) * 0.22);
+    const twigLength = length * (0.34 + rng(seed + 127) * 0.08);
+    growBranch(sx, sy, side * Math.min(1.48, Math.abs(twigAngle)), twigLength, depth - 2, seed * 2.13 + 19, side);
+  }
+}
+
+// Uneven boughs rise from different heights along the trunk. Their roots,
+// angles and lengths vary slightly on each side so the canopy feels organic.
+for (const side of [-1, 1]) {
+  for (let k = 0; k < 9; k++) {
+    const t = k / 8;
+    const seed = k * 17 + (side > 0 ? 101 : 207);
+    const y = 350 + t * 940 + (rng(seed + 3) - 0.5) * 52;
+    const angle = 0.82 - t * 0.27 + rng(seed + 5) * 0.32;
+    const length = 500 - t * 120 + rng(seed + 9) * 120;
+    const trunkX = 700 + 18 * Math.sin(y * 0.004) - 8 * Math.sin(y * 0.011);
+    growBranch(trunkX, y, side * angle, length, 6, seed, side);
+  }
+  // Shorter crown limbs fill the upper canopy close to the brilliant crown.
+  for (let k = 0; k < 3; k++) {
+    const seed = 900 + k * 23 + (side > 0 ? 1 : 2);
+    const y = 245 + k * 94 + rng(seed) * 28;
+    const angle = 0.76 + k * 0.09 + rng(seed + 4) * 0.10;
+    const length = 360 - k * 28 + rng(seed + 7) * 55;
+    growBranch(700 + side * 4, y, side * angle, length, 5, seed, side);
+  }
+}
+
+// Small glowing leaves remain at branch tips between the member portraits.
+branchTips.forEach((tip, index) => {
+  if (index % 4 !== 0 || tip.x < 45 || tip.x > 1355 || tip.y < 35 || tip.y > 1740) return;
+  const leaf = el('ellipse', {
+    cx: tip.x, cy: tip.y, rx: 5.2, ry: 2.4,
+    fill: '#eaffff', stroke: '#9de3ff', 'stroke-width': 0.8,
+    opacity: 0.88, filter: 'url(#leafGlow)',
+    transform: `rotate(${tip.side * 34} ${tip.x} ${tip.y})`
+  });
+  leaf.setAttribute('class', 'tree-tip-leaf');
+});
+
+// Sample candidate positions on the Bézier curves. The greedy spacing pass
+// keeps portrait ornaments distinct while retaining the natural branch layout.
+const portraitCandidates = [];
+for (const segment of branchSegments) {
+  // Place most portraits on finer outer twigs, with a few on larger limbs.
+  const samples = segment.depth <= 5 ? [0.28, 0.54, 0.80] : [0.72];
+  for (const t of samples) {
+    const mt = 1 - t;
+    const x = mt * mt * segment.x + 2 * mt * t * segment.cx + t * t * segment.x2;
+    const y = mt * mt * segment.y + 2 * mt * t * segment.cy + t * t * segment.y2;
+    if (x >= 50 && x <= 1350 && y >= 40 && y <= 1800) {
+      portraitCandidates.push({ x, y, depth: segment.depth, side: segment.side, seed: segment.seed, t });
+    }
+  }
+}
+portraitCandidates.sort((a, b) => a.depth - b.depth || a.y - b.y || a.x - b.x);
+
+function choosePortraitPositions(minGap) {
+  const candidates = portraitCandidates;
+  if (!candidates.length) return [];
+  const used = new Uint8Array(candidates.length);
+  const nearest = new Float64Array(candidates.length);
+  nearest.fill(Infinity);
+  const picked = [];
+  // Start high in the crown, then repeatedly choose the candidate farthest
+  // from every portrait already placed. This spreads members across the tree.
+  let first = 0;
+  for (let i = 1; i < candidates.length; i++) {
+    const a = candidates[i], b = candidates[first];
+    if (a.y < b.y || (a.y === b.y && Math.abs(a.x - 700) < Math.abs(b.x - 700))) first = i;
+  }
+  let chosen = first;
+  const minGapSquared = minGap * minGap;
+  while (chosen >= 0 && picked.length < members.length) {
+    const point = candidates[chosen];
+    used[chosen] = 1;
+    picked.push(point);
+    let bestIndex = -1, bestDistance = -1;
+    for (let i = 0; i < candidates.length; i++) {
+      if (used[i]) continue;
+      const dx = candidates[i].x - point.x;
+      const dy = candidates[i].y - point.y;
+      const distance = dx * dx + dy * dy;
+      if (distance < nearest[i]) nearest[i] = distance;
+      if (nearest[i] > bestDistance) {
+        bestDistance = nearest[i];
+        bestIndex = i;
+      }
+    }
+    chosen = bestDistance >= minGapSquared ? bestIndex : -1;
+  }
+  return picked;
+}
+
+let portraitPositions = choosePortraitPositions(41);
+for (let gap = 40; portraitPositions.length < members.length && gap >= 31; gap--) {
+  portraitPositions = choosePortraitPositions(gap);
+}
+// A final fallback is only used if the member count grows beyond the designed
+// layout; it uses the next distinct curve points rather than a separate grid.
+if (portraitPositions.length < members.length) {
+  const used = new Set(portraitPositions);
+  for (const point of portraitCandidates) {
+    if (used.has(point)) continue;
+    portraitPositions.push(point);
+    used.add(point);
+    if (portraitPositions.length >= members.length) break;
+  }
+}
+
+portraitPositions.slice(0, members.length).forEach((point, index) => {
+  const member = members[index];
+  const radius = 18.0;
+  const clipId = `silverlakePortraitClip${index}`;
+  const clip = el('clipPath', { id: clipId }, defs);
+  el('circle', { cx: point.x, cy: point.y, r: radius - 1.1 }, clip);
+
+  const group = el('g', {
+    class: 'tree-person', tabindex: '0', role: 'button',
+    'aria-label': `Open ${textFor(member)} profile`,
+    'data-member-index': index
+  });
+  el('circle', {
+    class: 'portrait-halo', cx: point.x, cy: point.y, r: radius + 6,
+    fill: '#9fe5ff', opacity: 0.22, filter: 'url(#portraitGlow)'
+  }, group);
+  el('circle', {
+    class: 'portrait-ring', cx: point.x, cy: point.y, r: radius + 1.8,
+    fill: '#061420', stroke: '#ddf9ff', 'stroke-width': 2.2
+  }, group);
+  el('image', {
+    href: member.avatar,
+    'xlink:href': member.avatar,
+    x: point.x - radius + 1.1,
+    y: point.y - radius + 1.1,
+    width: (radius - 1.1) * 2,
+    height: (radius - 1.1) * 2,
+    preserveAspectRatio: 'xMidYMid slice',
+    'clip-path': `url(#${clipId})`
+  }, group);
+  el('circle', {
+    class: 'portrait-highlight', cx: point.x, cy: point.y, r: radius - 1.1,
+    fill: 'none', stroke: '#ffffff', 'stroke-width': 0.85, opacity: 0.68
+  }, group);
+
+  group.addEventListener('click', () => openProfile(index));
+  group.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      openProfile(index);
+    }
+  });
+});
+
+const treeCount = document.querySelector('.tree-heading p');
+if (treeCount) treeCount.textContent = `${members.length} MEMBERS · ONE SHARED STORY`;
+
+$('treeFullscreen').onclick = () => {
+  if (document.fullscreenElement) {
+    document.exitFullscreen?.();
+  } else if (svg.requestFullscreen) {
+    svg.requestFullscreen().catch(() => toast('Fullscreen is unavailable in this browser.'));
+  } else {
+    toast('Fullscreen is unavailable in this browser.');
+  }
+};
+$('treeZoom').onclick = () => {
+  treeScale = treeScale === 1 ? 1.35 : 1;
+  svg.style.transform = `scale(${treeScale})`;
+  svg.style.transformOrigin = 'center top';
+  svg.style.transition = 'transform .45s ease';
+  $('treeZoom').textContent = treeScale === 1 ? 'ZOOM INTO THE BRANCHES' : 'RESET TREE VIEW';
+};
 // Reveal-on-scroll and mobile navigation.
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));$('menu').onclick=()=>$('navlinks').classList.toggle('open');document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>$('navlinks').classList.remove('open')));
 // Fireworks, with low-motion preference support.
