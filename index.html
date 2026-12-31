@@ -273,7 +273,77 @@ for(let s of [-1,1]){for(let j=0;j<6;j++){let y=1160-j*145,angle=s*(.38+j*.105),
 for(let s of [-1,1])for(let j=0;j<4;j++){grow(700+s*10,600-j*80,s*(.12+j*.14),210+j*32,5,50+j*3+(s>0?1:0))}
 // 233 leaves distributed in the natural canopy envelope; each opens its member card when captured.
 function rng(n){let x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)}const canopy=[];for(let i=0;i<233;i++){let side=i%2?1:-1,band=Math.floor(i/2),row=band%17,col=Math.floor(band/17);let y=260+row*62+rng(i+2)*34;let spread=120+row*25;let x=700+side*(spread+col*24+rng(i+10)*45);x=Math.max(80,Math.min(1320,x));canopy.push({x,y,side,i})}
-canopy.forEach((p,i)=>{let g=el('g',{'class':'branch-hit',tabindex:'0','role':'button','aria-label':i<members.length?('Open Silverlake member '+(i+1)):('Unlisted Silverlake member place '+(i+1))});let rot=p.side*32;el('path',{class:'leaf',d:`M ${p.x-14} ${p.y} C ${p.x-7} ${p.y-10} ${p.x+8} ${p.y-9} ${p.x+14} ${p.y} C ${p.x+6} ${p.y+10} ${p.x-8} ${p.y+9} ${p.x-14} ${p.y} Z`,transform:`rotate(${rot} ${p.x} ${p.y})`},g);el('path',{d:`M ${p.x-10} ${p.y} Q ${p.x} ${p.y+1} ${p.x+10} ${p.y}`,fill:'none',stroke:'#9fcfb2','stroke-width':'.7',transform:`rotate(${rot} ${p.x} ${p.y})`},g);if(i%2===0){el('text',{x:p.x,y:p.y+2,'text-anchor':'middle','font-size':'5.2','font-family':'system-ui',fill:'#092016'},g).textContent=String(i+1).padStart(3,'0')}if(i<members.length){g.addEventListener('click',()=>openProfile(i));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openProfile(i)}})}else{g.addEventListener('click',()=>toast('This branch is reserved for a member whose individual profile was not captured.'))}});
+
+canopy.forEach((p, i) => {
+  const g = el('g', {
+    class: 'branch-hit',
+    tabindex: '0',
+    role: 'button',
+    'aria-label': i < members.length
+      ? 'Open ' + textFor(members[i])
+      : 'Unlisted Silverlake member'
+  });
+
+  if (i < members.length) {
+    const m = members[i];
+    const radius = 25;
+    const clipId = 'memberClip' + i;
+
+    const clip = el('clipPath', { id: clipId }, defs);
+    el('circle', {
+      cx: p.x, cy: p.y, r: radius - 2
+    }, clip);
+
+    el('circle', {
+      cx: p.x, cy: p.y, r: radius + 5,
+      fill: '#071a12',
+      stroke: '#d5ffe8',
+      'stroke-width': '3',
+      filter: 'url(#treeGlow)'
+    }, g);
+
+    el('image', {
+      href: m.avatar,
+      x: p.x - radius,
+      y: p.y - radius,
+      width: radius * 2,
+      height: radius * 2,
+      preserveAspectRatio: 'xMidYMid slice',
+      'clip-path': 'url(#' + clipId + ')'
+    }, g);
+
+    el('circle', {
+      cx: p.x, cy: p.y, r: radius - 2,
+      fill: 'none',
+      stroke: '#eafff1',
+      'stroke-width': '1.5'
+    }, g);
+
+    g.addEventListener('click', () => openProfile(i));
+
+    g.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openProfile(i);
+      }
+    });
+  } else {
+    const rot = p.side * 32;
+
+    el('path', {
+      class: 'leaf',
+      d: `M ${p.x-14} ${p.y}
+          C ${p.x-7} ${p.y-10} ${p.x+8} ${p.y-9} ${p.x+14} ${p.y}
+          C ${p.x+6} ${p.y+10} ${p.x-8} ${p.y+9} ${p.x-14} ${p.y} Z`,
+      transform: `rotate(${rot} ${p.x} ${p.y})`
+    }, g);
+
+    g.addEventListener('click', () =>
+      toast('This branch is reserved for a member whose individual profile was not captured.')
+    );
+  }
+});
+
 $('treeFullscreen').onclick=()=>{const box=$('treeSvg');if(box.requestFullscreen)box.requestFullscreen().catch(()=>toast('Fullscreen is unavailable in this browser.'))};$('treeZoom').onclick=()=>{treeScale=treeScale===1?1.5:1;svg.style.transform=`scale(${treeScale})`;svg.style.transformOrigin='center top';svg.style.transition='transform .5s';$('treeZoom').textContent=treeScale===1?'ZOOM INTO THE BRANCHES':'RESET TREE VIEW'};
 // Reveal-on-scroll and mobile navigation.
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));$('menu').onclick=()=>$('navlinks').classList.toggle('open');document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>$('navlinks').classList.remove('open')));
