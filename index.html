@@ -218,7 +218,20 @@ function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&
 const DB=window.SILVERLAKE_DB||{};
 const wishForm=$('wishForm'),wishName=$('wishName'),wishMessage=$('wishMessage'),wishStatus=$('wishStatus'),wishSubmit=$('wishSubmit'),wishCounter=$('wishCounter');
 function wishConfigReady(){return /^https:\/\//.test(DB.url||'')&&!!DB.anonKey&&DB.anonKey!=='YOUR_SUPABASE_ANON_KEY'}
-function wishHeaders(extra={}){return {'apikey':DB.anonKey,'Authorization':'Bearer '+DB.anonKey,'Content-Type':'application/json',...extra}}
+function wishHeaders(extra = {}) {
+  const headers = {
+    apikey: DB.anonKey,
+    'Content-Type': 'application/json',
+    ...extra
+  };
+
+  // Only legacy JWT keys need this Authorization header.
+  if (/^eyJ/.test(DB.anonKey || '')) {
+    headers.Authorization = 'Bearer ' + DB.anonKey;
+  }
+
+  return headers;
+}
 function renderWishes(rows){$('wall').innerHTML=rows.length?rows.map(n=>`<article class="note"><blockquote>“${safe(n.message)}”</blockquote><small>${safe(n.name)}</small></article>`).join(''):'<p class="tree-note" style="grid-column:1/-1">The wish wall is waiting for its first message.</p>'}
 async function loadWishes(){
  if(!wishConfigReady()){$('wall').innerHTML='<p class="tree-note" style="grid-column:1/-1">The shared wish wall is ready. Connect its database using the included setup guide to load everyone’s wishes.</p>';wishStatus.textContent='Shared database setup is still required.';return}
