@@ -1,0 +1,21 @@
+SILVERLAKE 2027 — DIGITAL YEARBOOK
+
+HOW TO OPEN
+1. Extract the entire ZIP folder.
+2. Open Silverlake_2027/index.html in Chrome, Firefox, or another modern browser.
+3. Keep the assets folder and people.json in the same folder as index.html.
+
+FEATURES
+- Cinematic New Year opening and countdown to 1 January 2027.
+- Animated member roll call with profile pictures and source-captured Telegram name/username strips.
+- Searchable profile archive and profile pop-up.
+- New Year letters saved locally in the browser, with JSON export.
+- Original, recursively branched white tree with 233 glowing leaves.
+
+SOURCE COVERAGE
+The Telegram screenshots confirm 233 group members. This build contains 189 individual profile captures: 17 previously extracted profiles plus 172 additional profile screenshots. The remaining 44 tree leaves are intentionally unlabelled because the supplied archive does not include an individual profile capture for each of those members. No identities or usernames were invented.
+
+NOTES
+- Letter submissions are local to the device/browser. A shared online database is required for everyone to see submissions from one another.
+- The tree leaves are keepsake positions, not Telegram numeric account IDs. Tap a captured member's leaf to open their profile.
+- Some usernames are not visible in the original profile capture; the original row is shown as captured.
